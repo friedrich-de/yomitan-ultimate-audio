@@ -2,17 +2,19 @@
 
 # Cloudflare Worker Yomitan Audio Source
 
-**!! Japanese Only !!**
+> [!WARNING]
+> **This project is not actively maintained.** The repository is archived and read-only.
+>
+> Please use the hosted version on Patreon instead. It is the "Audio Enjoyer" tier for $1 a month, and it saves you the trouble of setting up a Cloudflare and AWS account.
+>
+> - **Get access:** https://www.patreon.com/quizmaster/membership
+> - **Setup guide:** https://animecards.site/yomitan_audio/
 
-**No commits does not mean not maintained. If there's a problem, create an issue!**
+**!! Japanese Only !!**
 
 This is a self deployable Cloudflare Worker that serves as an audio source for Yomitan. Hosting it for yourself falls completely within the free limits of Cloudflare Workers. As an audio source it can be used from any device without having to run a local server or install an Anki-Addon or have any local storage used up. [^1]
 
 Additionally it has extra features like pitch accent aware TTS and boasts the largest collection of Japanese audio available. Read more here: <https://animecards.site/yomitan_audio/>
-
-## Too lazy to setup?
-
-If you want a no-hassle setup consider signing up for the $1 tier on the Patreon: <https://www.patreon.com/quizmaster/membership>. It saves you the trouble of setting up a Cloudflare and AWS account to enjoy all features. 🙂
 
 ## Setup
 
